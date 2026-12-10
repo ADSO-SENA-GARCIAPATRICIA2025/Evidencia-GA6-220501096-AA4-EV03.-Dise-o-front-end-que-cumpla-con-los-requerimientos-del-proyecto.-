@@ -1,0 +1,52 @@
+/* ==========================================================================
+   FOOTSY · Tokens del sistema de diseño (heredados del prototipo EV02)
+   Color primario #0B66DB · Manrope (títulos) + Inter (texto)
+   Espaciado 8 / 16 / 24 / 32 px · Radios 8 / 16 / 24 px
+   ========================================================================== */
+:root {
+  /* Color */
+  --blue: #0B66DB;
+  --blue-700: #0952B0;
+  --blue-100: #D6E6FB;
+  --blue-50: #EAF2FD;
+  --white: #FFFFFF;
+  --gray-50: #F3F7FC;
+  --gray-100: #E8EEF6;
+  --gray-200: #D5DDE9;
+  --gray-500: #5A6577;      /* texto secundario · contraste 5.9:1 sobre blanco */
+  --dark: #1F2533;          /* texto principal  · contraste 15:1 sobre blanco */
+  --success: #16A34A;
+  --success-text: #136C34;  /* variante accesible para texto */
+  --success-bg: #E6F6EC;
+  --error: #EF4444;
+  --error-text: #B42318;
+  --error-bg: #FDECEC;
+  --warning-text: #8A5A00;
+  --warning-bg: #FFF4D6;
+
+  /* Tipografía */
+  --font-head: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Espaciado y radios */
+  --sp-1: 8px;
+  --sp-2: 16px;
+  --sp-3: 24px;
+  --sp-4: 32px;
+  --sp-5: 48px;
+  --r-1: 8px;
+  --r-2: 16px;
+  --r-3: 24px;
+  --r-pill: 999px;
+
+  /* Elevación */
+  --shadow-1: 0 2px 8px rgba(31, 37, 51, .06);
+  --shadow-2: 0 8px 24px rgba(11, 102, 219, .12);
+  --shadow-3: 0 16px 40px rgba(31, 37, 51, .18);
+
+  /* Layout */
+  --topbar-h: 60px;
+  --tabbar-h: 68px;
+  --maxw: 1200px;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}

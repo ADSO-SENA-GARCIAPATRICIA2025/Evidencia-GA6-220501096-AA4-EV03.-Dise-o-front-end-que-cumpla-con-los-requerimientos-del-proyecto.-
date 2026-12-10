@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B66DB">
+<meta name="description" content="Crea tu cuenta en Footsy.">
+<title>Crear cuenta · Footsy</title>
+<link rel="icon" href="img/ui/favicon.png">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="registro">
+<main id="contenido" class="auth">
+  <section class="auth-hero on-blue">
+    <a class="brand" href="index.html" aria-label="Footsy — Inicio"><img src="img/ui/logo-footsy-blanco.svg" alt="Footsy" width="124" height="33"></a>
+    <div class="hero-copy"><h1>Crea tu cuenta en Footsy</h1><p>Regístrate en un minuto y empieza a comprar. Es gratis.</p></div>
+    <div class="side-art"><img src="img/productos/air-force-shadow.jpg" alt="" aria-hidden="true" style="object-position:50% 40%"></div>
+  </section>
+  <section class="auth-card" aria-labelledby="reg-h">
+    <h2 id="reg-h">Registro</h2>
+    <form id="form-registro" novalidate class="form-grid">
+      <div class="field"><label for="nombre">Nombre completo</label><input class="input" id="nombre" name="nombre" autocomplete="name" placeholder="Ej: Marina Martínez" required><p class="field-error" id="e-nombre" role="alert"></p></div>
+      <div class="field"><label for="email">Correo electrónico</label><input class="input" id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="nombre@correo.com" required><p class="field-error" id="e-email" role="alert"></p></div>
+      <div class="field"><label for="telefono">Celular</label><input class="input" id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="300 123 4567" required><p class="field-error" id="e-telefono" role="alert"></p></div>
+      <div class="field"><label for="password">Contraseña</label>
+        <div class="input-wrap"><input class="input" id="password" name="password" type="password" autocomplete="new-password" placeholder="Mínimo 8 caracteres" aria-describedby="hint-pass" required>
+        <button type="button" class="toggle-pass" data-toggle-pass aria-label="Mostrar contraseña"><svg class="i " aria-hidden="true" focusable="false"><use href="#i-eye"/></svg></button></div>
+        <div class="strength" id="strength" data-level="0" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <p class="field-hint" id="hint-pass">Usa 8 o más caracteres con letras y números.</p><p class="field-error" id="e-password" role="alert"></p></div>
+      <div class="field"><label for="password2">Confirmar contraseña</label><input class="input" id="password2" name="password2" type="password" autocomplete="new-password" placeholder="Repite tu contraseña" required><p class="field-error" id="e-password2" role="alert"></p></div>
+      <div><label class="check"><input type="checkbox" id="terminos" name="terminos"><span>Acepto los <a href="#" onclick="return false">términos y condiciones</a> y la <a href="#" onclick="return false">política de privacidad</a>.</span></label>
+        <p class="field-error" id="err-terminos" role="alert" style="display:block;margin-top:6px" hidden>Debes aceptar los términos para crear tu cuenta.</p></div>
+      <button class="btn btn-primary btn-block" type="submit">Crear cuenta</button>
+    </form>
+    <p class="alt">¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+  </section>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

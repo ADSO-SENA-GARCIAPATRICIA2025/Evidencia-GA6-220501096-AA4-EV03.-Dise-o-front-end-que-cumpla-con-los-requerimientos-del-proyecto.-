@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B66DB">
+<meta name="description" content="Descubre el calzado deportivo y urbano de Footsy.">
+<title>Inicio · Footsy</title>
+<link rel="icon" href="img/ui/favicon.png">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="home">
+<main id="contenido" class="page page-home">
+  <div class="home-head"><p class="t-muted" id="home-hello">Bienvenido a Footsy</p><h2>¿Qué estilo buscas hoy?</h2></div>
+  <form class="searchbar hide-desktop" role="search" action="busqueda.html" method="get"><svg class="i " aria-hidden="true" focusable="false"><use href="#i-search"/></svg><label class="sr-only" for="home-q">Buscar calzado</label><input id="home-q" class="input" type="search" name="q" placeholder="Buscar calzado…" autocomplete="off"></form>
+  <section class="hero-promo on-blue" aria-labelledby="hero-t">
+    <div class="hero-copy-home"><span class="badge">Colección 2026</span><h1 id="hero-t">Corre ligero,<br>pisa fuerte</h1><p>Explora nuevas colecciones y ofertas de temporada.</p><a class="btn btn-white" href="catalogo.html?cat=running">Ver colección</a></div>
+    <img src="img/productos/free-rn-flyknit.jpg" alt="Zapatilla de running roja Nike Free RN Flyknit" width="900" height="600">
+  </section>
+  <section aria-labelledby="h-cats"><div class="section-head"><h2 id="h-cats">Categorías</h2></div><div class="cat-grid" id="cat-grid"></div></section>
+  <section aria-labelledby="h-dest"><div class="section-head"><h2 id="h-dest">Destacados</h2><a class="link-more" href="catalogo.html">Ver todo <svg class="i i-sm" aria-hidden="true" focusable="false"><use href="#i-chev"/></svg></a></div><div class="products rail" id="dest"></div></section>
+  <section aria-label="Beneficios" class="perks">
+    <div class="perk"><span class="ico"><svg class="i " aria-hidden="true" focusable="false"><use href="#i-truck"/></svg></span><div><strong>Envío gratis</strong><span>En compras desde $200.000</span></div></div>
+    <div class="perk"><span class="ico"><svg class="i " aria-hidden="true" focusable="false"><use href="#i-refresh"/></svg></span><div><strong>Cambios sin costo</strong><span>30 días para devolver</span></div></div>
+    <div class="perk"><span class="ico"><svg class="i " aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></span><div><strong>Pago seguro</strong><span>Tus datos siempre protegidos</span></div></div>
+  </section>
+  <section aria-labelledby="h-of"><div class="section-head"><h2 id="h-of">Ofertas de temporada</h2><a class="link-more" href="catalogo.html">Ver catálogo <svg class="i i-sm" aria-hidden="true" focusable="false"><use href="#i-chev"/></svg></a></div><div class="products" id="ofertas"></div></section>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

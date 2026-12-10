@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B66DB">
+<meta name="description" content="Sistema de diseño de Footsy: colores, tipografía, componentes, menús y reglas de usabilidad.">
+<title>Guía de estilos · Footsy</title>
+<link rel="icon" href="img/ui/favicon.png">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="guia">
+<main id="contenido" class="page">
+<div class="doc">
+  <header class="doc-hero on-blue"><small>Footsy · Interfaz gráfica GA6-220501096-AA3-EV03</small><h1>Guía de estilos</h1><p>Sistema de diseño heredado del prototipo EV02 y aplicado a todas las pantallas de la tienda: colores, tipografía, espaciado, componentes, menús y reglas de usabilidad.</p></header>
+
+  <section class="block" aria-labelledby="g1"><h2 id="g1">1. Principios de diseño</h2>
+    <div class="rules">
+      <div class="rule"><h3><svg class="i " aria-hidden="true" focusable="false"><use href="#i-check"/></svg> Claridad</h3><p>Una acción principal por pantalla, en azul y con texto verbo-objeto: “Añadir al carrito”, “Confirmar pedido”.</p></div>
+      <div class="rule"><h3><svg class="i " aria-hidden="true" focusable="false"><use href="#i-grid"/></svg> Consistencia</h3><p>Mismos colores, radios y componentes en las 14 pantallas. El usuario aprende una vez y reutiliza.</p></div>
+      <div class="rule"><h3><svg class="i " aria-hidden="true" focusable="false"><use href="#i-shield"/></svg> Confianza</h3><p>Mensajes de error claros, confirmaciones antes de acciones delicadas y datos de compra siempre visibles.</p></div>
+      <div class="rule"><h3><svg class="i " aria-hidden="true" focusable="false"><use href="#i-phone"/></svg> Móvil primero</h3><p>Se diseña desde 360 px y se adapta a tableta (≥640 px) y escritorio (≥900 px).</p></div>
+    </div></section>
+
+  <section class="block" aria-labelledby="g2"><h2 id="g2">2. Paleta de colores</h2>
+    <div class="swatches"><div class="swatch"><i style="background:#0B66DB"></i><div><b>Azul primario</b><code>#0B66DB</code><span class="t-muted">Botones principales, enlaces, estados activos, barra inferior</span></div></div><div class="swatch"><i style="background:#0952B0"></i><div><b>Azul oscuro</b><code>#0952B0</code><span class="t-muted">Estado hover y texto sobre fondos azul claro</span></div></div><div class="swatch"><i style="background:#EAF2FD"></i><div><b>Azul suave</b><code>#EAF2FD</code><span class="t-muted">Fondos de iconos, elementos seleccionados, avisos informativos</span></div></div><div class="swatch"><i style="background:#F3F7FC"></i><div><b>Gris claro</b><code>#F3F7FC</code><span class="t-muted">Fondo de las pantallas y superficies sutiles</span></div></div><div class="swatch"><i style="background:#1F2533"></i><div><b>Gris oscuro</b><code>#1F2533</code><span class="t-muted">Texto principal e iconos</span></div></div><div class="swatch"><i style="background:#5A6577"></i><div><b>Gris medio</b><code>#5A6577</code><span class="t-muted">Texto secundario y descripciones</span></div></div><div class="swatch"><i style="background:#FFFFFF;box-shadow:inset 0 0 0 1px #E8EEF6"></i><div><b>Blanco</b><code>#FFFFFF</code><span class="t-muted">Tarjetas, campos y barra superior</span></div></div><div class="swatch"><i style="background:#16A34A"></i><div><b>Verde éxito</b><code>#16A34A</code><span class="t-muted">Confirmaciones y estados correctos (texto: #136C34)</span></div></div><div class="swatch"><i style="background:#EF4444"></i><div><b>Rojo error</b><code>#EF4444</code><span class="t-muted">Errores y acciones destructivas (texto: #B42318)</span></div></div></div>
+    <h3>Contraste de texto (WCAG 2.1 AA: mínimo 4,5:1)</h3>
+    <div class="contrast">
+      <div style="background:#0B66DB;color:#fff">Blanco sobre azul <small>5,33 : 1</small></div>
+      <div style="background:#fff;color:#1F2533;box-shadow:inset 0 0 0 1px #E8EEF6">Gris oscuro sobre blanco <small style="background:#E8EEF6">15,32 : 1</small></div>
+      <div style="background:#fff;color:#5A6577;box-shadow:inset 0 0 0 1px #E8EEF6">Gris medio sobre blanco <small style="background:#E8EEF6">5,89 : 1</small></div>
+      <div style="background:#EAF2FD;color:#0952B0">Azul oscuro sobre azul suave <small>6,54 : 1</small></div>
+      <div style="background:#FDECEC;color:#B42318">Error sobre fondo error <small>5,76 : 1</small></div>
+      <div style="background:#E6F6EC;color:#136C34">Éxito sobre fondo éxito <small>5,82 : 1</small></div>
+    </div></section>
+
+  <section class="block" aria-labelledby="g3"><h2 id="g3">3. Tipografía</h2>
+    <p class="t-muted">Títulos y botones en <strong>Manrope</strong>; texto corrido, etiquetas y formularios en <strong>Inter</strong>. Ambas se incluyen en el proyecto (carpeta <code>fonts/</code>), por lo que funcionan sin conexión.</p>
+    <div>
+      <div class="type-row"><small>Título 1 · 32 px · 700</small><span class="t-head" style="font-size:32px;font-weight:700">Camina con estilo</span></div>
+      <div class="type-row"><small>Título 2 · 24 px · 700</small><span class="t-head" style="font-size:24px;font-weight:700">Ofertas de temporada</span></div>
+      <div class="type-row"><small>Título 3 · 18 px · 600</small><span class="t-head" style="font-size:18px;font-weight:600">Dirección de entrega</span></div>
+      <div class="type-row"><small>Cuerpo · 15 px · 400</small><span>Explora categorías, compara modelos y paga como prefieras.</span></div>
+      <div class="type-row"><small>Pequeño · 12 px · 500</small><span class="t-small t-muted">Talla 40 · Cant. 1</span></div>
+      <div class="type-row"><small>Botón · 14 px · 700</small><span class="t-head" style="font-size:14px;font-weight:700">AÑADIR AL CARRITO</span></div>
+    </div></section>
+
+  <section class="block" aria-labelledby="g4"><h2 id="g4">4. Espaciado y bordes redondeados</h2>
+    <div><div class="space-row"><b style="width:44px">8 px</b><i style="width:8px"></i></div><div class="space-row"><b style="width:44px">16 px</b><i style="width:16px"></i></div><div class="space-row"><b style="width:44px">24 px</b><i style="width:24px"></i></div><div class="space-row"><b style="width:44px">32 px</b><i style="width:32px"></i></div></div>
+    <div class="radius-row"><div style="border-radius:8px">8 px<br>campos</div><div style="border-radius:16px">16 px<br>tarjetas</div><div style="border-radius:24px">24 px<br>paneles</div><div style="border-radius:999px;width:140px;height:48px">botón píldora</div></div></section>
+
+  <section class="block" aria-labelledby="g5"><h2 id="g5">5. Componentes</h2>
+    <h3>Botones</h3>
+    <div class="demo-row"><button class="btn btn-primary">Primario</button><button class="btn btn-secondary">Secundario</button><button class="btn btn-outline">Contorno</button><button class="btn btn-ghost">Texto</button><button class="btn btn-danger">Destructivo</button><button class="btn btn-primary" disabled>Deshabilitado</button></div>
+    <h3>Campos de formulario</h3>
+    <div class="form-row">
+      <div class="field"><label for="demo1">Correo electrónico</label><input class="input" id="demo1" placeholder="nombre@correo.com"><span class="field-hint">Texto de ayuda bajo el campo.</span></div>
+      <div class="field has-error"><label for="demo2">Celular</label><input class="input" id="demo2" value="12345" aria-invalid="true" aria-describedby="demo2e"><p class="field-error" id="demo2e">Ingresa un celular de 10 dígitos que empiece por 3.</p></div>
+    </div>
+    <h3>Chips, insignias y estados</h3>
+    <div class="demo-row"><button class="chip" aria-pressed="true">Todos</button><button class="chip" aria-pressed="false">Running</button><span class="badge">Nuevo</span><span class="badge">-24%</span><span class="status status-camino">En camino</span><span class="status status-entregado">Entregado</span><span class="status status-cancelado">Cancelado</span><span class="status status-preparando">Preparando</span></div>
+    <h3>Alertas</h3>
+    <div class="form-grid"><div class="alert alert-info"><svg class="i " aria-hidden="true" focusable="false"><use href="#i-info"/></svg><span>Información: te faltan $70.300 para tener envío gratis.</span></div><div class="alert alert-success"><svg class="i " aria-hidden="true" focusable="false"><use href="#i-check"/></svg><span>Éxito: tus datos se guardaron correctamente.</span></div><div class="alert alert-error"><svg class="i " aria-hidden="true" focusable="false"><use href="#i-alert"/></svg><span>Error: ese código no es válido.</span></div></div>
+    <h3>Tarjeta de producto y cantidad</h3>
+    <div class="demo-row" style="align-items:flex-start"><div style="width:230px" id="demo-card"></div><div class="qty" role="group" aria-label="Cantidad de ejemplo"><button type="button" aria-label="Disminuir"><svg class="i i-sm" aria-hidden="true" focusable="false"><use href="#i-minus"/></svg></button><output>2</output><button type="button" aria-label="Aumentar"><svg class="i i-sm" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></button></div></div></section>
+
+  <section class="block" aria-labelledby="g6"><h2 id="g6">6. Menús y navegación</h2>
+    <div class="rules">
+      <div class="rule"><h3><svg class="i " aria-hidden="true" focusable="false"><use href="#i-phone"/></svg> Móvil: barra inferior</h3><p>5 destinos siempre visibles: Home, Catálogo, Búsqueda, Favoritos y Perfil. El destino activo se resalta y se anuncia con <code>aria-current</code>.</p></div>
+      <div class="rule"><h3><svg class="i " aria-hidden="true" focusable="false"><use href="#i-grid"/></svg> Escritorio: barra superior</h3><p>Logo, menú principal (Home, Catálogo, Búsqueda, Favoritos), y accesos rápidos a notificaciones, carrito y perfil.</p></div>
+      <div class="rule"><h3><svg class="i " aria-hidden="true" focusable="false"><use href="#i-back"/></svg> Pantallas interiores</h3><p>Detalle, carrito, checkout, pedidos y notificaciones muestran flecha de regreso y título centrado.</p></div>
+      <div class="rule"><h3><svg class="i " aria-hidden="true" focusable="false"><use href="#i-bag"/></svg> Contadores</h3><p>El carrito y las notificaciones muestran un contador rojo con el número de elementos pendientes.</p></div>
+    </div></section>
+
+  <section class="block" aria-labelledby="g7"><h2 id="g7">7. Usabilidad y accesibilidad aplicadas</h2>
+    <div class="rules">
+      <div class="rule"><h3>Visibilidad del estado</h3><p>Avisos tipo toast al añadir al carrito o guardar favoritos; pasos de compra y seguimiento de pedido.</p></div>
+      <div class="rule"><h3>Control y libertad</h3><p>Se puede deshacer la eliminación de un producto del carrito, limpiar filtros y cancelar la edición del perfil.</p></div>
+      <div class="rule"><h3>Prevención de errores</h3><p>Tallas agotadas deshabilitadas, cantidad limitada al stock y confirmación antes de cerrar sesión.</p></div>
+      <div class="rule"><h3>Mensajes de error útiles</h3><p>Cada campo explica qué corregir y cómo, junto al propio campo y con <code>role="alert"</code>.</p></div>
+      <div class="rule"><h3>Teclado y lectores de pantalla</h3><p>Enlace “Saltar al contenido”, foco visible, etiquetas en todos los campos y textos alternativos en las imágenes.</p></div>
+      <div class="rule"><h3>Áreas táctiles</h3><p>Botones e iconos de al menos 44 × 44 px, con separación suficiente entre ellos.</p></div>
+      <div class="rule"><h3>Movimiento reducido</h3><p>Las animaciones se desactivan si el sistema operativo lo solicita (<code>prefers-reduced-motion</code>).</p></div>
+      <div class="rule"><h3>Diseño adaptable</h3><p>Puntos de quiebre en 640 px y 900 px; rejillas de 2, 3 y 4 columnas según el ancho.</p></div>
+    </div></section>
+</div>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

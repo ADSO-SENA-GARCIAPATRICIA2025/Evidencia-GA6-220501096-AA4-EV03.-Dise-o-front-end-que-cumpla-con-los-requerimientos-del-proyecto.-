@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B66DB">
+<meta name="description" content="Tu perfil y datos personales en Footsy.">
+<title>Mi perfil · Footsy</title>
+<link rel="icon" href="img/ui/favicon.png">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="perfil">
+<main id="contenido" class="page page-perfil">
+  <h1 class="page-title">Mi perfil</h1>
+  <div class="profile-grid">
+    <section class="profile-card on-blue" aria-label="Resumen de tu cuenta">
+      <div class="profile-id"><span class="avatar" id="p-avatar" aria-hidden="true">?</span><div><h2 id="p-name"></h2><p id="p-mail"></p></div></div>
+      <div class="stats"><div><b id="st-orders">0</b><span>Pedidos</span></div><div><b id="st-favs">0</b><span>Favoritos</span></div><div><b id="st-notif">0</b><span>Avisos</span></div></div>
+    </section>
+    <section class="card" aria-labelledby="dp-h">
+      <div class="card-title-row"><h2 class="card-title" id="dp-h" style="font-size:18px">Datos personales</h2><button type="button" class="btn btn-secondary btn-sm" id="btn-edit"><svg class="i i-sm" aria-hidden="true" focusable="false"><use href="#i-edit"/></svg> Editar</button></div>
+      <form id="form-datos" class="form-grid data-form" novalidate>
+        <div class="field"><label for="d-nombre">Nombre completo</label><input class="input" id="d-nombre" autocomplete="name"><p class="field-error" id="e-d-nombre" role="alert"></p></div>
+        <div class="field"><label for="d-email">Correo electrónico</label><input class="input" id="d-email" type="email" autocomplete="email" readonly aria-describedby="h-email"><p class="field-hint" id="h-email">El correo es tu usuario y no se puede cambiar.</p></div>
+        <div class="form-row"><div class="field"><label for="d-tel">Celular</label><input class="input" id="d-tel" type="tel" autocomplete="tel-national" placeholder="Sin registrar"><p class="field-error" id="e-d-tel" role="alert"></p></div>
+        <div class="field"><label for="d-nac">Fecha de nacimiento</label><input class="input" id="d-nac" type="date" autocomplete="bday"></div></div>
+        <div class="edit-actions" id="edit-actions" hidden><button type="button" class="btn btn-outline" id="btn-cancel">Cancelar</button><button type="submit" class="btn btn-primary">Guardar cambios</button></div>
+      </form>
+    </section>
+    <nav aria-label="Mi cuenta"><div class="list-menu">
+      <a href="pedidos.html"><span class="ico"><svg class="i " aria-hidden="true" focusable="false"><use href="#i-package"/></svg></span><span class="grow">Mis pedidos</span><svg class="i chev" aria-hidden="true" focusable="false"><use href="#i-chev"/></svg></a>
+      <a href="notificaciones.html"><span class="ico"><svg class="i " aria-hidden="true" focusable="false"><use href="#i-bell"/></svg></span><span class="grow">Notificaciones</span><span class="menu-badge" id="menu-notif-badge"></span><svg class="i chev" aria-hidden="true" focusable="false"><use href="#i-chev"/></svg></a>
+      <a href="favoritos.html"><span class="ico"><svg class="i " aria-hidden="true" focusable="false"><use href="#i-heart"/></svg></span><span class="grow">Mis favoritos</span><svg class="i chev" aria-hidden="true" focusable="false"><use href="#i-chev"/></svg></a>
+      <button type="button" data-soon><span class="ico"><svg class="i " aria-hidden="true" focusable="false"><use href="#i-pin"/></svg></span><span class="grow">Mis direcciones</span><svg class="i chev" aria-hidden="true" focusable="false"><use href="#i-chev"/></svg></button>
+      <button type="button" data-soon><span class="ico"><svg class="i " aria-hidden="true" focusable="false"><use href="#i-help"/></svg></span><span class="grow">Ayuda y soporte</span><svg class="i chev" aria-hidden="true" focusable="false"><use href="#i-chev"/></svg></button>
+      <button type="button" id="btn-logout" class="danger"><span class="ico"><svg class="i " aria-hidden="true" focusable="false"><use href="#i-logout"/></svg></span><span class="grow">Cerrar sesión</span></button>
+    </div></nav>
+  </div>
+</main>
+<dialog class="modal" id="dlg-logout" aria-labelledby="lo-h"><div class="modal-body">
+  <h2 id="lo-h" style="font-size:22px">¿Cerrar sesión?</h2><p class="t-muted">Podrás volver a ingresar cuando quieras. Tu carrito y tus favoritos se conservan en este dispositivo.</p>
+  <div class="actions"><button class="btn btn-danger" type="button" id="confirm-logout">Sí, cerrar sesión</button><button class="btn btn-ghost" type="button" data-close>Cancelar</button></div></div></dialog>
+
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

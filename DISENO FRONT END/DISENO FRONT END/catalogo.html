@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B66DB">
+<meta name="description" content="Catálogo de calzado Footsy: running, casual, training y urbano.">
+<title>Catálogo · Footsy</title>
+<link rel="icon" href="img/ui/favicon.png">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="catalogo">
+<main id="contenido" class="page page-catalogo">
+  <div class="page-head"><nav class="breadcrumb" aria-label="Ruta"><a href="home.html">Inicio</a> <span aria-hidden="true">/</span> <span>Catálogo</span></nav><h1 class="page-title">Catálogo</h1><p class="lead page-title" style="font-size:16px;font-weight:400">Encuentra tu próximo par por categoría y precio.</p></div>
+  <div class="toolbar">
+    <div class="chips" id="cat-chips" role="group" aria-label="Filtrar por categoría"></div>
+    <div class="toolbar-right"><p id="count" aria-live="polite"></p><label class="sr-only" for="sort">Ordenar por</label>
+      <select class="select" id="sort"><option value="destacados">Destacados</option><option value="precio_asc">Menor precio</option><option value="precio_desc">Mayor precio</option><option value="nombre">Nombre A–Z</option></select></div>
+  </div>
+  <div class="products" id="grid"></div>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

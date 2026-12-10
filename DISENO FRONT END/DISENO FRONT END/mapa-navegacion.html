@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B66DB">
+<meta name="description" content="Mapa de navegación y pantallas de la interfaz gráfica de Footsy.">
+<title>Mapa de navegación · Footsy</title>
+<link rel="icon" href="img/ui/favicon.png">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="mapa">
+<main id="contenido" class="page">
+<div class="doc">
+  <header class="doc-hero on-blue"><small>Footsy · Interfaz gráfica GA6-220501096-AA3-EV03</small><h1>Mapa de navegación</h1><p>Recorrido del usuario por las 14 pantallas diseñadas en el prototipo EV02 y desarrolladas aquí en HTML, CSS y JavaScript. Pulsa cualquier elemento para abrirlo.</p></header>
+  <section class="block" aria-labelledby="m1"><h2 id="m1">Flujo principal</h2>
+    <div class="flow">
+      <div class="flow-row"><a class="flow-node main" href="index.html">Splash</a><span class="flow-arrow" aria-hidden="true">→</span><a class="flow-node main" href="onboarding.html">Onboarding</a><span class="flow-arrow" aria-hidden="true">→</span><a class="flow-node main" href="login.html">Acceso</a></div>
+      <div class="flow-row"><a class="flow-node sub" href="login.html">Inicio de sesión</a><a class="flow-node sub" href="registro.html">Registro</a></div><span class="flow-arrow" aria-hidden="true">↓</span>
+      <div class="flow-box"><b>Navegación principal · barra inferior / superior</b>
+        <div class="flow-row"><a class="flow-node main" href="home.html">Home</a><a class="flow-node main" href="catalogo.html">Catálogo</a><a class="flow-node main" href="busqueda.html">Búsqueda</a><a class="flow-node main" href="favoritos.html">Favoritos</a><a class="flow-node main" href="perfil.html">Perfil</a></div></div><span class="flow-arrow" aria-hidden="true">↓</span>
+      <div class="flow-row"><a class="flow-node " href="producto.html?id=5">Detalle del producto</a><a class="flow-node " href="carrito.html">Carrito</a><a class="flow-node " href="pedidos.html">Mis pedidos</a><a class="flow-node " href="notificaciones.html">Notificaciones</a></div><span class="flow-arrow" aria-hidden="true">↓</span>
+      <div class="flow-row"><span class="flow-node ">Detalle: elegir talla</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node ">Carrito: cantidades y cupón</span><span class="flow-arrow" aria-hidden="true">→</span><a class="flow-node " href="checkout.html">Checkout</a><span class="flow-arrow" aria-hidden="true">→</span><a class="flow-node main" href="pedidos.html?nuevo=1">Pedido confirmado</a></div>
+    </div></section>
+  <section class="block" aria-labelledby="m2"><h2 id="m2">Pantallas</h2><div class="screens"><a class="screen-link" href="index.html"><span class="num">1</span><div><strong>Splash</strong><span>Pantalla de carga con la marca</span></div></a><a class="screen-link" href="onboarding.html"><span class="num">2</span><div><strong>Onboarding</strong><span>Tres pantallas de bienvenida</span></div></a><a class="screen-link" href="login.html"><span class="num">3</span><div><strong>Inicio de sesión</strong><span>Acceso y recuperación de contraseña</span></div></a><a class="screen-link" href="registro.html"><span class="num">4</span><div><strong>Registro</strong><span>Crear cuenta con validaciones</span></div></a><a class="screen-link" href="home.html"><span class="num">5</span><div><strong>Home</strong><span>Promoción, categorías y destacados</span></div></a><a class="screen-link" href="catalogo.html"><span class="num">6</span><div><strong>Catálogo</strong><span>Filtro por categoría y orden</span></div></a><a class="screen-link" href="busqueda.html"><span class="num">7</span><div><strong>Búsqueda</strong><span>Búsqueda y filtros por precio y talla</span></div></a><a class="screen-link" href="producto.html?id=5"><span class="num">8</span><div><strong>Detalle del producto</strong><span>Galería, tallas y compra</span></div></a><a class="screen-link" href="favoritos.html"><span class="num">9</span><div><strong>Favoritos</strong><span>Productos guardados</span></div></a><a class="screen-link" href="carrito.html"><span class="num">10</span><div><strong>Carrito de compras</strong><span>Cantidades, cupón y resumen</span></div></a><a class="screen-link" href="checkout.html"><span class="num">11</span><div><strong>Checkout</strong><span>Dirección, pago y horario</span></div></a><a class="screen-link" href="perfil.html"><span class="num">12</span><div><strong>Mi perfil</strong><span>Datos personales y accesos</span></div></a><a class="screen-link" href="pedidos.html"><span class="num">13</span><div><strong>Mis pedidos</strong><span>Historial y seguimiento</span></div></a><a class="screen-link" href="notificaciones.html"><span class="num">14</span><div><strong>Notificaciones</strong><span>Avisos de pedidos y ofertas</span></div></a></div></section>
+  <section class="block" aria-labelledby="m3"><h2 id="m3">Pantallas de apoyo</h2><div class="screens"><a class="screen-link" href="guia-estilos.html"><span class="num">+</span><div><strong>Guía de estilos</strong><span>Colores, tipografía y componentes</span></div></a></div>
+    <p class="t-muted">Las pantallas de Checkout, Mi perfil, Mis pedidos y Notificaciones requieren sesión: si no la tienes, la app te lleva a Iniciar sesión y luego vuelve a la pantalla que querías abrir.</p></section>
+</div>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B66DB">
+<meta name="description" content="Conoce las principales funciones de Footsy.">
+<title>Cómo funciona · Footsy</title>
+<link rel="icon" href="img/ui/favicon.png">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="onboarding">
+<main id="contenido" class="onb">
+  <div class="onb-top"><img src="img/ui/logo-footsy-azul.svg" alt="Footsy" width="124" height="33"><button type="button" class="btn btn-ghost" id="onb-skip">Omitir</button></div>
+  <div class="onb-slides" aria-roledescription="carrusel" aria-label="Introducción a Footsy">
+    <div class="onb-track" id="onb-track">
+      <section class="onb-slide" aria-roledescription="diapositiva" aria-label="1 de 3">
+        <div class="onb-art"><img src="img/productos/free-rn-flyknit.jpg" alt="Zapatilla de running roja sobre fondo rojo" style="object-position:50% 50%"><span class="tag"><svg class="i i-sm" aria-hidden="true" focusable="false"><use href="#i-bag"/></svg> Compra fácil y segura</span></div>
+        <div class="onb-copy"><h1>Compra fácil y segura</h1><p>Explora categorías, compara modelos y paga como prefieras, todo desde un mismo lugar.</p></div>
+      </section>
+      <section class="onb-slide" aria-roledescription="diapositiva" aria-label="2 de 3">
+        <div class="onb-art"><img src="img/productos/air-force-shadow.jpg" alt="Zapatillas en tonos pastel" style="object-position:50% 40%"><span class="tag"><svg class="i i-sm" aria-hidden="true" focusable="false"><use href="#i-ruler"/></svg> Tu talla ideal</span></div>
+        <div class="onb-copy"><h2 style="font-size:32px">Encuentra tu talla ideal</h2><p>Filtra por talla, categoría y precio. Te mostramos solo lo que está disponible para ti.</p></div>
+      </section>
+      <section class="onb-slide" aria-roledescription="diapositiva" aria-label="3 de 3">
+        <div class="onb-art"><img src="img/productos/air-force-carhartt.jpg" alt="Zapatilla urbana color trigo sobre tela" style="object-position:50% 50%"><span class="tag"><svg class="i i-sm" aria-hidden="true" focusable="false"><use href="#i-truck"/></svg> Sigue tu pedido</span></div>
+        <div class="onb-copy"><h2 style="font-size:32px">Sigue tu pedido</h2><p>Recibe avisos del estado de tu compra y consulta tu historial cuando quieras.</p></div>
+      </section>
+    </div>
+  </div>
+  <div class="onb-bottom"><div class="pager" id="pager" role="group" aria-label="Pantallas de introducción"></div><button type="button" class="btn btn-primary btn-block" id="onb-next">Siguiente</button></div>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B66DB">
+<meta name="description" content="Busca calzado por nombre, categoría, precio y talla.">
+<title>Búsqueda · Footsy</title>
+<link rel="icon" href="img/ui/favicon.png">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="busqueda">
+<main id="contenido" class="page page-busqueda">
+  <h1 class="page-title">Búsqueda</h1>
+  <form class="searchbar big" role="search" id="sform"><div class="field"><svg class="i " aria-hidden="true" focusable="false"><use href="#i-search"/></svg><label class="sr-only" for="q">Buscar calzado</label><input id="q" class="input" type="search" placeholder="Buscar calzado…" autocomplete="off" enterkeyhint="search" maxlength="60"></div><button class="btn btn-primary" type="submit">Buscar</button></form>
+  <div class="search-layout">
+    <details class="card filters" id="filters"><summary><span style="display:flex;gap:10px;align-items:center"><svg class="i " aria-hidden="true" focusable="false"><use href="#i-sliders"/></svg> Filtros</span><svg class="i chev" aria-hidden="true" focusable="false"><use href="#i-chev"/></svg></summary>
+      <div class="filter-body">
+        <div class="filter-block" id="recent-block" hidden><h3>Búsquedas recientes <button type="button" id="clear-recent">Borrar</button></h3><div class="chips" id="recent"></div></div>
+        <div class="filter-block"><h3>Categoría</h3><div class="chips" id="f-cat"></div></div>
+        <div class="filter-block"><h3>Precio máximo</h3><label class="sr-only" for="f-price">Precio máximo</label><input type="range" id="f-price" min="100000" max="300000" step="10000" value="300000"><div class="range-out"><span>Hasta</span><output id="f-price-out" for="f-price">$300.000</output></div></div>
+        <div class="filter-block"><h3>Talla</h3><div class="chips" id="f-size"></div></div>
+        <button type="button" class="btn btn-outline btn-sm" id="clear">Limpiar filtros</button>
+      </div></details>
+    <section aria-label="Resultados" aria-live="polite"><p id="res-count" class="t-muted"></p><div id="res" class="stack"></div></section>
+  </div>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>
